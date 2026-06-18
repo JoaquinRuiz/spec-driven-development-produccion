@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Spec Kit / artefactos generados
+.specify/
+specs/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
